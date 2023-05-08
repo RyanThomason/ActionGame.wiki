@@ -24,9 +24,17 @@ Ryan Thomason, Devan Everette, and Sajid Rahman
 |----|--------|--------|-----------|---------|----|
 |Crosshair|Ryan|In-Game|crosshairpng.png|X|05/07/2023|
 ## External Assets/Libraries
-
+|Assets|File Name|Source|
+|------|---------|------|
+|Gun|Gun.prefab|[https://assetstore.unity.com/packages/3d/props/guns/sci-fi-gun-162872](https://assetstore.unity.com/packages/3d/props/guns/sci-fi-gun-162872)|
+|Missle Tower|Missle Tower.fbx|(Link)|
+|Pulse Tower|Pulse Tower.fbx|(Link)|
+|Tesla Tower|Tesla Tower.fbx|(Link)|
+|Enemy|Enemy.fbx|(Link)|
+|(Sound)|(Sound Clip Name)|(Sound Clip Link)|
 ## Classes List
-
+|Name|Assigned|Location|Description|Completed|Date|
+|----|--------|--------|-----------|---------|----|
 ## Code Organization
 
 ## Code Guidelines
