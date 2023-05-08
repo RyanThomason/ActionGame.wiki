@@ -7,7 +7,7 @@ Ryan Thomason, Devan Everette, and Sajid Rahman
 
 ## Table of Contents
 
-1. [Asset List](#Asset-List)
+1.[Asset List](#Asset-List)
 
 2.[External Assets/Libraries](#External-Assets/Libraries)
 
