@@ -42,8 +42,8 @@ Ryan Thomason, Devan Everette, and Sajid Rahman
 |Gun|Ryan|In-Game|Handles the shooting of projectiles and the overheat mechanic of the gun|X|05/07/2023|
 |PlayerLook|Ryan|In-Game|Handles the first-person camera that interacts with the mouse movement of the player|X|05/07/2023|
 |PlayerMovement|Ryan|In-Game|Handles the character movement velocity and gravity|X|05/07/2023|
-|TowerBuilding|Sajid|In-Game|(Description)|X|05/07/2023|
-|TowerManager|Sajid|In-Game|(Description)|X|05/07/2023|
+|TowerBuilding|Sajid|In-Game|Handles the condition of if the player is in the plot to build the tower and presses 'e', then build the tower at this location|X|05/07/2023|
+|TowerManager|Sajid|In-Game|Handles the tower range, damage, and attack speed. Also handles the tower following the nearest or farthest enemies and attacks the selected target|X|05/07/2023|
 ## Code Organization
 
 ## Code Guidelines
