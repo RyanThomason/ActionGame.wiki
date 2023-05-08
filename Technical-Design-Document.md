@@ -27,10 +27,10 @@ Ryan Thomason, Devan Everette, and Sajid Rahman
 |Assets|File Name|Source|
 |------|---------|------|
 |Gun|Gun.prefab|[https://assetstore.unity.com/packages/3d/props/guns/sci-fi-gun-162872](https://assetstore.unity.com/packages/3d/props/guns/sci-fi-gun-162872)|
-|Missle Tower|Missle Tower.fbx|(Link)|
-|Pulse Tower|Pulse Tower.fbx|(Link)|
-|Tesla Tower|Tesla Tower.fbx|(Link)|
-|Enemy|Enemy.fbx|(Link)|
+|Missle Tower|Missle Tower.fbx|[https://sketchfab.com/3d-models/missile-turret-bf41ead41c924080ab5773902c968a23](https://sketchfab.com/3d-models/missile-turret-bf41ead41c924080ab5773902c968a23)|
+|Pulse Tower|Pulse Tower.fbx|[https://sketchfab.com/3d-models/turret-2173ffbced46448c8ae4e07d987beb62](https://sketchfab.com/3d-models/turret-2173ffbced46448c8ae4e07d987beb62)|
+|Tesla Tower|Tesla Tower.fbx|[https://sketchfab.com/3d-models/rusty-teslacoil-turret-3-of-3-a493bb91843149e8a57c591ac9c75316](https://sketchfab.com/3d-models/rusty-teslacoil-turret-3-of-3-a493bb91843149e8a57c591ac9c75316)|
+|Enemy|Enemy.fbx|[https://sketchfab.com/3d-models/animated-low-poly-spider-game-ready-2d79c585b5404a23b7bcc0be06068283](https://sketchfab.com/3d-models/animated-low-poly-spider-game-ready-2d79c585b5404a23b7bcc0be06068283)|
 |(Sound)|(Sound Clip Name)|(Sound Clip Link)|
 ## Classes List
 |Name|Assigned|Location|Description|Completed|Date|
