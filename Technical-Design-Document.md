@@ -7,17 +7,17 @@ Ryan Thomason, Devan Everette, and Sajid Rahman
 
 ## Table of Contents
 
-1.[Asset List](#Asset-List)
+1. [Asset List](#Asset-List)
 
-2.[External Assets/Libraries](#External-Assets/Libraries)
+2. [External Assets/Libraries](#External-Assets/Libraries)
 
-3.[Classes List](#Classes-List)
+3. [Classes List](#Classes-List)
 
-4.[Code Organization](#Code-Organization)
+4. [Code Organization](#Code-Organization)
 
-5.[Code Guidelines](#Code-Guidelines)
+5. [Code Guidelines](#Code-Guidelines)
 
-6.[Branch Policies](#Branch-Policies) 
+6. [Branch Policies](#Branch-Policies) 
 
 ## Asset List
 
