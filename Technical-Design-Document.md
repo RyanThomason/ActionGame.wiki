@@ -20,7 +20,9 @@ Ryan Thomason, Devan Everette, and Sajid Rahman
 6. [Branch Policies](#Branch-Policies) 
 
 ## Asset List
-
+|Name|Assigned|Location|Description|Completed|Date|
+|----|--------|--------|-----------|---------|----|
+|Crosshair|Ryan|In-Game|crosshairpng.png|X|05/07/2023|
 ## External Assets/Libraries
 
 ## Classes List
