@@ -31,7 +31,7 @@ Ryan Thomason, Devan Everette, and Sajid Rahman
 |Pulse Tower|Pulse Tower.fbx|[https://sketchfab.com/3d-models/turret-2173ffbced46448c8ae4e07d987beb62](https://sketchfab.com/3d-models/turret-2173ffbced46448c8ae4e07d987beb62)|
 |Tesla Tower|Tesla Tower.fbx|[https://sketchfab.com/3d-models/rusty-teslacoil-turret-3-of-3-a493bb91843149e8a57c591ac9c75316](https://sketchfab.com/3d-models/rusty-teslacoil-turret-3-of-3-a493bb91843149e8a57c591ac9c75316)|
 |Enemy|Enemy.fbx|[https://sketchfab.com/3d-models/animated-low-poly-spider-game-ready-2d79c585b5404a23b7bcc0be06068283](https://sketchfab.com/3d-models/animated-low-poly-spider-game-ready-2d79c585b5404a23b7bcc0be06068283)|
-|(Sound)|(Sound Clip Name)|(Sound Clip Link)|
+|Gun Shot|laser-gun-19sf.mp3|[https://www.soundfishing.eu/sound/laser-gun (Laser Gun 19)](https://www.soundfishing.eu/sound/laser-gun)|
 ## Classes List
 |Name|Assigned|Location|Description|Completed|Date|
 |----|--------|--------|-----------|---------|----|
