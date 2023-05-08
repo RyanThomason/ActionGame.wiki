@@ -28,5 +28,16 @@ Ryan Thomason, Devan Everette, and Sajid Rahman
 ## Code Organization
 
 ## Code Guidelines
+None
 
 ## Branch Policies
+### Main
+Used for the finished and finalized version of our game
+### test-branch
+Used as our merge branch for testing the game before uploading to the main branch
+### dje-branch
+Used for Devan's changes on the environment
+### rmt-branch
+Used for Ryan's changes on the environment
+### rsaji-branch
+Used for Sajid's changes on the environment
