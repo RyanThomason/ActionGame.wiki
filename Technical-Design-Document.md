@@ -35,13 +35,13 @@ Ryan Thomason, Devan Everette, and Sajid Rahman
 ## Classes List
 |Name|Assigned|Location|Description|Completed|Date|
 |----|--------|--------|-----------|---------|----|
-|Bullet|Ryan/Devan|In-Game|(Description)|X|05/07/2023|
-|Core|Ryan/Devan|In-Game|(Description)|X|05/07/2023|
-|Enemy|Devan|In-Game|(Description)|X|05/07/2023|
-|EnemySpawner|Devan|In-Game|(Description)|X|05/07/2023|
-|Gun|Ryan|In-Game|(Description)|X|05/07/2023|
-|PlayerLook|Ryan|In-Game|(Description)|X|05/07/2023|
-|PlayerMovement|Ryan|In-Game|(Description)|X|05/07/2023|
+|Bullet|Ryan/Devan|In-Game|Handles the amount of damage enemies take and destroy of enemies after certain amount of damage|X|05/07/2023|
+|Core|Ryan/Devan|In-Game|Handles the core's health and the interaction of losing health when enemies come into contact with the core|X|05/07/2023|
+|Enemy|Devan|In-Game|Handles the movement, rotation, and health of enemies |X|05/07/2023|
+|EnemySpawner|Devan|In-Game|Handles the instantiation of enemy prefabs and the waves of enemy spawns|X|05/07/2023|
+|Gun|Ryan|In-Game|Handles the shooting of projectiles and the overheat mechanic of the gun|X|05/07/2023|
+|PlayerLook|Ryan|In-Game|Handles the first-person camera that interacts with the mouse movement of the player|X|05/07/2023|
+|PlayerMovement|Ryan|In-Game|Handles the character movement velocity and gravity|X|05/07/2023|
 |TowerBuilding|Sajid|In-Game|(Description)|X|05/07/2023|
 |TowerManager|Sajid|In-Game|(Description)|X|05/07/2023|
 ## Code Organization
