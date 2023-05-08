@@ -35,6 +35,15 @@ Ryan Thomason, Devan Everette, and Sajid Rahman
 ## Classes List
 |Name|Assigned|Location|Description|Completed|Date|
 |----|--------|--------|-----------|---------|----|
+|Bullet|Ryan/Devan|In-Game|(Description)|X|05/07/2023|
+|Core|Ryan/Devan|In-Game|(Description)|X|05/07/2023|
+|Enemy|Devan|In-Game|(Description)|X|05/07/2023|
+|EnemySpawner|Devan|In-Game|(Description)|X|05/07/2023|
+|Gun|Ryan|In-Game|(Description)|X|05/07/2023|
+|PlayerLook|Ryan|In-Game|(Description)|X|05/07/2023|
+|PlayerMovement|Ryan|In-Game|(Description)|X|05/07/2023|
+|TowerBuilding|Sajid|In-Game|(Description)|X|05/07/2023|
+|TowerManager|Sajid|In-Game|(Description)|X|05/07/2023|
 ## Code Organization
 
 ## Code Guidelines
