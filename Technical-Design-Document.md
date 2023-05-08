@@ -45,9 +45,13 @@ Ryan Thomason, Devan Everette, and Sajid Rahman
 |TowerBuilding|Sajid|In-Game|Handles the condition of if the player is in the plot to build the tower and presses 'e', then build the tower at this location|X|05/07/2023|
 |TowerManager|Sajid|In-Game|Handles the tower range, damage, and attack speed. Also handles the tower following the nearest or farthest enemies and attacks the selected target|X|05/07/2023|
 ## Code Organization
+![image](https://user-images.githubusercontent.com/73131611/236875288-34f95059-4c38-449c-b9db-d35d35a3bde3.png)
+
+
 
 ## Code Guidelines
-None
+- Clean Code
+- Detailed comments
 
 ## Branch Policies
 ### Main
